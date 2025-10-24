@@ -47,7 +47,6 @@ public class Tarjeta {
         System.out.println("Tipo: " + tipo);
         if (tipo.equalsIgnoreCase("Crédito")) {
             System.out.printf("Límite: $%.2f\n", limiteCredito);
-            
         }
         System.out.println("---------------------------------");
     }
